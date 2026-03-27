@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Minoshi!👋
 
-<!--
-**mino2001/mino2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About Me
+I am a detail-oriented Intern QA Engineer and an IT undergraduate with a strong passion for quality assurance and software testing.
+I am a quick learner committed to problem-solving and delivering high-quality results in real-world IT projects
 
-Here are some ideas to get you started:
+Current Focus
+I am currently reading for a B.Sc. (Hons) in Information Technology for Business at Coventry University.
+I recently completed a professional internship at ABI Systems (PVT) Ltd, where I focused on manual and automated test case design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technical Stack
+Testing & API: Cypress, Appium, J-Meter, and Postman.
+Development: Java, GitHub, Visual Studio Code, and Android Studio.
+Databases: SQLite, MS SQL Server, and Oracle.
+
+Contact Information
+Email: shadeenaminoshi@gmail.com 
+LinkedIn: linkedin.com/in/shadeena-minoshi
